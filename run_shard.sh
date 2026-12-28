@@ -4,7 +4,7 @@
 set -euo pipefail
 export HOME=/home/duytan LC_ALL=C.UTF-8 DEBIAN_FRONTEND=noninteractive
 apt-get update -qq
-apt-get install -y -qq --no-install-recommends python3 zstd time libgomp1 libreadline8t64 libxaw7 libxt6t64 libx11-6 libxft2 libfontconfig1 libstdc++6 > /dev/null
+apt-get install -y -qq --no-install-recommends zstd time $(cat /repo/apt.txt) > /dev/null
 ( cd /usr/lib/x86_64-linux-gnu && sha256sum -c /repo/libs.sha256 ) || { echo "LIBRARY_MISMATCH"; dpkg -l libc6 libgomp1 libstdc++6 | tail -3; exit 4; }
 mkdir -p "$HOME"; cat /repo/payload/"$LOT".tar.zst* | zstd -dc | tar -xf - -C /
 D=$HOME/work_tmp/gha/$LOT
