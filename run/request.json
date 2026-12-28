@@ -1,13 +1,92 @@
 {
- "at": "2026-12-28T20:10:52.597Z",
- "lot": "h3",
- "tag": "h3-mau",
+ "at": "2026-12-28T20:41:33.198Z",
+ "lot": "loa",
+ "tag": "loa-1",
  "par": 3,
  "shards": [
   [
-   "b_ss_11_25",
-   "b_ss_11_100_5A_eq",
-   "b_ss_11_100_5A_comp"
+   "GOC_WHOLE_ss_n40C_1p60V_r31_p0_s3",
+   "WHOLE_ss_100C_1p60V_r31_p1_s3"
+  ],
+  [
+   "CUT_ss_n40C_1p95V_r0_p0",
+   "CUT_sf_n40C_1p95V_r31_p0",
+   "WHOLE_tt_25C_1p80V_r31_p1_s3"
+  ],
+  [
+   "CUT_ss_n40C_1p95V_r0_p1",
+   "CUT_sf_n40C_1p95V_r31_p1",
+   "WHOLE_fs_n40C_1p60V_r31_p1_s3"
+  ],
+  [
+   "CUT_ss_n40C_1p95V_r15_p0",
+   "CUT_sf_100C_1p60V_r15_p1",
+   "WHOLE_ff_n40C_1p60V_r31_p1_s3"
+  ],
+  [
+   "CUT_ss_n40C_1p95V_r15_p1",
+   "CUT_sf_100C_1p60V_r31_p1",
+   "WHOLE_sf_100C_1p95V_r31_p1_s3"
+  ],
+  [
+   "CUT_ss_n40C_1p95V_r31_p0",
+   "CUT_sf_100C_1p95V_r0_p1",
+   "WHOLE_ss_100C_1p95V_r31_p1_s3"
+  ],
+  [
+   "CUT_ss_n40C_1p95V_r31_p1",
+   "CUT_sf_100C_1p95V_r15_p0",
+   "WHOLE_ss_n40C_1p95V_r31_p1_s3"
+  ],
+  [
+   "CUT_ss_100C_1p95V_r0_p0",
+   "CUT_sf_100C_1p95V_r15_p1",
+   "WHOLE_sf_n40C_1p95V_r31_p1_s3"
+  ],
+  [
+   "CUT_ss_100C_1p95V_r0_p1",
+   "CUT_sf_100C_1p95V_r31_p0",
+   "WHOLE_fs_n40C_1p95V_r31_p1_s3"
+  ],
+  [
+   "CUT_ss_100C_1p95V_r15_p0",
+   "CUT_sf_100C_1p95V_r31_p1",
+   "WHOLE_ff_n40C_1p95V_r31_p1_s3"
+  ],
+  [
+   "CUT_ss_100C_1p95V_r15_p1",
+   "WHOLE_sf_n40C_1p60V_r31_p0_s3",
+   "WHOLE_ss_100C_1p95V_r31_p0_s3"
+  ],
+  [
+   "CUT_ss_100C_1p95V_r31_p0",
+   "WHOLE_sf_100C_1p60V_r31_p0_s3",
+   "WHOLE_ss_n40C_1p95V_r31_p0_s3"
+  ],
+  [
+   "CUT_ss_100C_1p95V_r31_p1",
+   "WHOLE_ss_100C_1p60V_r31_p0_s3",
+   "WHOLE_sf_n40C_1p95V_r31_p0_s3"
+  ],
+  [
+   "CUT_sf_n40C_1p95V_r0_p0",
+   "WHOLE_tt_25C_1p80V_r31_p0_s3",
+   "WHOLE_fs_n40C_1p95V_r31_p0_s3"
+  ],
+  [
+   "CUT_sf_n40C_1p95V_r0_p1",
+   "WHOLE_fs_n40C_1p60V_r31_p0_s3",
+   "WHOLE_ff_n40C_1p95V_r31_p0_s3"
+  ],
+  [
+   "CUT_sf_n40C_1p95V_r15_p0",
+   "WHOLE_ff_n40C_1p60V_r31_p0_s3",
+   "WHOLE_sf_n40C_1p60V_r31_p1_s3"
+  ],
+  [
+   "CUT_sf_n40C_1p95V_r15_p1",
+   "WHOLE_sf_100C_1p95V_r31_p0_s3",
+   "WHOLE_sf_100C_1p60V_r31_p1_s3"
   ]
  ]
 }
