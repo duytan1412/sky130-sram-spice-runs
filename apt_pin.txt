@@ -1,0 +1,6 @@
+gcc-16-base=16-20260322-1ubuntu1.1
+libc-bin=2.43-2ubuntu2.8
+libc6=2.43-2ubuntu2.8
+libgomp1=16-20260322-1ubuntu1.1
+libstdc++6=16-20260322-1ubuntu1.1
+python3-numpy=1:2.3.5+ds-3ubuntu1
