@@ -1,38 +1,190 @@
 {
- "at": "2026-12-28T21:29:11.716Z",
- "lot": "loa",
- "tag": "loa-goc10",
- "par": 1,
+ "at": "2026-12-28T21:31:02.450Z",
+ "lot": "h3",
+ "tag": "h3-1",
+ "par": 3,
  "shards": [
   [
-   "GOC_WHOLE_tt_25C_1p80V_r31_p0_s3"
+   "d_sf_21_cycle"
   ],
   [
-   "GOC_WHOLE_tt_25C_1p80V_r31_p1_s3"
+   "b_sf_21_25",
+   "c_ff_1_100_A5_same",
+   "c_ff_4_100_5A_same",
+   "c_ff_6_25_5A_opp",
+   "c_ff_8_25_A5_same",
+   "b_sf_28_100_5A_comp",
+   "b_ss_16_100_5A_eq"
   ],
   [
-   "GOC_WHOLE_ff_n40C_1p60V_r31_p0_s3"
+   "b_sf_22_25",
+   "c_ff_2_100_5A_opp",
+   "c_ff_4_100_A5_opp",
+   "c_ff_6_25_5A_same",
+   "x_ff_1_25_5A_same",
+   "b_sf_28_100_5A_eq",
+   "b_ss_17_100_5A_comp"
   ],
   [
-   "GOC_WHOLE_ff_n40C_1p60V_r31_p1_s3"
+   "b_sf_23_25",
+   "c_ff_2_100_5A_same",
+   "c_ff_4_100_A5_same",
+   "c_ff_6_25_A5_opp",
+   "b_sf_21_100_5A_comp",
+   "b_sf_24_100_5A_comp",
+   "b_sf_28_100_A5_eq",
+   "b_ss_17_100_A5_comp"
   ],
   [
-   "GOC_WHOLE_ff_n40C_1p95V_r31_p0_s3"
+   "b_sf_24_25",
+   "c_ff_2_100_A5_opp",
+   "c_ff_4_25_5A_opp",
+   "c_ff_6_25_A5_same",
+   "b_sf_21_100_5A_eq",
+   "b_sf_24_100_5A_eq",
+   "b_ss_12_100_5A_comp",
+   "b_ss_17_100_A5_eq"
   ],
   [
-   "GOC_WHOLE_ff_n40C_1p95V_r31_p1_s3"
+   "b_sf_25_25",
+   "c_ff_2_100_A5_same",
+   "c_ff_4_25_5A_same",
+   "c_ff_7_100_5A_opp",
+   "b_sf_21_100_A5_comp",
+   "b_sf_24_100_A5_comp",
+   "b_ss_12_100_5A_eq",
+   "b_ss_18_100_5A_comp"
   ],
   [
-   "GOC_WHOLE_ss_100C_1p60V_r31_p0_s3"
+   "b_sf_26_25",
+   "c_ff_2_25_5A_opp",
+   "c_ff_4_25_A5_opp",
+   "c_ff_7_100_5A_same",
+   "b_sf_21_100_A5_eq",
+   "b_sf_24_100_A5_eq",
+   "b_ss_12_100_A5_comp",
+   "b_ss_18_100_5A_eq"
   ],
   [
-   "GOC_WHOLE_ss_100C_1p60V_r31_p1_s3"
+   "b_sf_27_25",
+   "c_ff_2_25_5A_same",
+   "c_ff_4_25_A5_same",
+   "c_ff_7_100_A5_opp",
+   "b_sf_22_100_5A_comp",
+   "b_sf_25_100_5A_comp",
+   "b_ss_12_100_A5_eq",
+   "b_ss_18_100_A5_comp"
   ],
   [
-   "GOC_WHOLE_ss_100C_1p95V_r31_p0_s3"
+   "b_sf_28_25",
+   "c_ff_2_25_A5_opp",
+   "c_ff_5_100_5A_opp",
+   "c_ff_7_100_A5_same",
+   "b_sf_22_100_5A_eq",
+   "b_sf_25_100_5A_eq",
+   "b_ss_13_100_5A_comp",
+   "b_ss_18_100_A5_eq"
   ],
   [
-   "GOC_WHOLE_ss_100C_1p95V_r31_p1_s3"
+   "b_ss_12_25",
+   "c_ff_2_25_A5_same",
+   "c_ff_5_100_5A_same",
+   "c_ff_7_25_5A_opp",
+   "b_sf_22_100_A5_comp",
+   "b_sf_25_100_A5_comp",
+   "b_ss_13_100_5A_eq"
+  ],
+  [
+   "b_ss_13_25",
+   "c_ff_3_100_5A_opp",
+   "c_ff_5_100_A5_opp",
+   "c_ff_7_25_5A_same",
+   "b_sf_22_100_A5_eq",
+   "b_sf_25_100_A5_eq",
+   "b_ss_13_100_A5_comp"
+  ],
+  [
+   "b_ss_15_25",
+   "c_ff_3_100_5A_same",
+   "c_ff_5_100_A5_same",
+   "c_ff_7_25_A5_opp",
+   "b_sf_23_100_5A_comp",
+   "b_sf_26_100_5A_comp",
+   "b_ss_13_100_A5_eq"
+  ],
+  [
+   "b_ss_17_25",
+   "c_ff_3_100_A5_opp",
+   "c_ff_5_25_5A_opp",
+   "c_ff_7_25_A5_same",
+   "b_sf_23_100_5A_eq",
+   "b_sf_26_100_5A_eq",
+   "b_ss_14_100_5A_comp"
+  ],
+  [
+   "b_ss_18_25",
+   "c_ff_3_100_A5_same",
+   "c_ff_5_25_5A_same",
+   "c_ff_8_100_5A_opp",
+   "b_sf_23_100_A5_comp",
+   "b_sf_26_100_A5_comp",
+   "b_ss_14_100_5A_eq"
+  ],
+  [
+   "c_ff_1_25_5A_opp",
+   "a_fs_38_25",
+   "c_ff_5_25_A5_opp",
+   "c_ff_8_100_5A_same",
+   "b_sf_23_100_A5_eq",
+   "b_sf_28_100_A5_comp",
+   "b_ss_17_100_5A_eq"
+  ],
+  [
+   "c_ff_1_25_5A_same",
+   "c_ff_1_100_5A_opp",
+   "c_ff_3_25_A5_opp",
+   "c_ff_6_100_5A_same",
+   "c_ff_8_25_5A_opp",
+   "b_sf_27_100_5A_eq",
+   "b_ss_15_100_A5_comp"
+  ],
+  [
+   "c_ff_1_25_A5_opp",
+   "c_ff_1_100_5A_same",
+   "c_ff_3_25_A5_same",
+   "c_ff_6_100_A5_opp",
+   "c_ff_8_25_5A_same",
+   "b_sf_27_100_A5_comp",
+   "b_ss_15_100_A5_eq"
+  ],
+  [
+   "c_ff_1_25_A5_same",
+   "c_ff_1_100_A5_opp",
+   "c_ff_4_100_5A_opp",
+   "c_ff_6_100_A5_same",
+   "c_ff_8_25_A5_opp",
+   "b_sf_27_100_A5_eq",
+   "b_ss_16_100_5A_comp"
+  ],
+  [
+   "a_fs_32_25",
+   "a_fs_34_25",
+   "a_fs_36_25",
+   "c_ff_3_25_5A_opp",
+   "c_ff_5_25_A5_same",
+   "c_ff_8_100_A5_opp",
+   "b_sf_26_100_A5_eq",
+   "b_ss_15_100_5A_comp"
+  ],
+  [
+   "a_fs_33_25",
+   "a_fs_35_25",
+   "a_fs_37_25",
+   "c_ff_3_25_5A_same",
+   "c_ff_6_100_5A_opp",
+   "c_ff_8_100_A5_same",
+   "b_sf_27_100_5A_comp",
+   "b_ss_15_100_5A_eq"
   ]
  ]
 }
