@@ -3,8 +3,10 @@
 # A case whose archive exists in /out is finished; its return code is in <id>/rc. The simulator result is never judged here.
 set -euo pipefail
 export HOME=/home/duytan LC_ALL=C.UTF-8 DEBIAN_FRONTEND=noninteractive
-apt-get update -qq
-apt-get install -y -qq --no-install-recommends zstd time --allow-downgrades $(cat /repo/apt.txt /repo/apt_pin.txt) > /dev/null || { echo "::error::APT_FAILED"; exit 3; }
+# the archive keeps only the newest libc; the snapshot of this date has the versions of the reference machine
+apt-get update -qq && apt-get install -y -qq --no-install-recommends ca-certificates > /dev/null
+SNAP=20261220T000000Z; apt-get update -qq --snapshot $SNAP
+apt-get install -y -qq --snapshot $SNAP --no-install-recommends zstd time --allow-downgrades $(cat /repo/apt.txt /repo/apt_pin.txt) > /dev/null || { echo "::error::APT_FAILED"; exit 3; }
 ( cd /usr/lib/x86_64-linux-gnu && sha256sum -c /repo/libs.sha256 ) || { echo "::error::LIBRARY_MISMATCH $(dpkg-query -W libc6 libgomp1 libstdc++6 | tr "\n\t" "  ")"; exit 4; }
 mkdir -p "$HOME"; cat /repo/payload/"$LOT".tar.zst* | zstd -dc | tar -xf - -C /
 D=$HOME/work_tmp/gha/$LOT

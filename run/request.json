@@ -1,13 +1,13 @@
 {
- "at": "2026-12-28T20:04:53.915Z",
- "lot": "h3",
- "tag": "h3-mau",
+ "at": "2026-12-28T20:08:27.249Z",
+ "lot": "loa",
+ "tag": "loa-mau",
  "par": 3,
  "shards": [
   [
-   "b_ss_11_25",
-   "b_ss_11_100_5A_eq",
-   "b_ss_11_100_5A_comp"
+   "WHOLE_fs_100C_1p60V_r31_p1_s3",
+   "CUT_ff_100C_1p95V_r0_p0",
+   "CUT_ss_n40C_1p60V_r15_p0"
   ]
  ]
 }
