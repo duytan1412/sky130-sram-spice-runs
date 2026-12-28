@@ -1,0 +1,62 @@
+name: spice
+# Runs the ngspice cases listed in run/request.json. Each finished case is stored as an asset of the release named by "tag".
+on:
+  push:
+    branches: [main]
+    paths: [run/request.json]
+permissions:
+  contents: write
+concurrency:
+  group: spice-${{ github.sha }}
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      lot: ${{ steps.p.outputs.lot }}
+      tag: ${{ steps.p.outputs.tag }}
+      par: ${{ steps.p.outputs.par }}
+      shards: ${{ steps.p.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for k in lot tag par; do
+            v=$(jq -er ".$k|tostring" run/request.json); [[ $v =~ ^[A-Za-z0-9_.-]+$ ]]; echo "$k=$v" >> "$GITHUB_OUTPUT"
+          done
+          jq -e '[.shards[][]] | all(test("^[A-Za-z0-9_.-]+$")) and (length == (unique|length))' run/request.json
+          echo "shards=$(jq -c '[.shards|to_entries[]|{n:.key,ids:(.value|join(" "))}]' run/request.json)" >> "$GITHUB_OUTPUT"
+          tag=$(jq -r .tag run/request.json)
+          gh release view "$tag" > /dev/null 2>&1 || gh release create "$tag" --target "$GITHUB_SHA" --title "$tag" --notes "Raw ngspice results, one archive per case."
+  sim:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 358
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    name: ${{ needs.plan.outputs.lot }}-${{ matrix.shard.n }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: simulate
+        timeout-minutes: 340
+        env:
+          LOT: ${{ needs.plan.outputs.lot }}
+          PAR: ${{ needs.plan.outputs.par }}
+          IDS: ${{ matrix.shard.ids }}
+        run: |
+          mkdir -p out
+          docker run --rm -e LOT -e PAR -e IDS -v "$PWD:/repo:ro" -v "$PWD/out:/out" "$(cat image.txt)" bash /repo/run_shard.sh
+      - name: store results
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob; f=(out/*.tar.zst); echo "${#f[@]} archives"
+          [ ${#f[@]} = 0 ] && exit 1
+          for i in 1 2 3 4 5; do gh release upload "${{ needs.plan.outputs.tag }}" "${f[@]}" --clobber && exit 0; sleep $((RANDOM % 30 + 10)); done
+          exit 1
