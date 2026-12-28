@@ -1,0 +1,12 @@
+{
+ "lot": "loa",
+ "tag": "loa-mau",
+ "par": 3,
+ "shards": [
+  [
+   "WHOLE_fs_100C_1p60V_r31_p1_s3",
+   "CUT_ff_100C_1p95V_r0_p0",
+   "CUT_ss_n40C_1p60V_r15_p0"
+  ]
+ ]
+}
