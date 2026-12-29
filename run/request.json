@@ -1,73 +1,12 @@
 {
- "at": "2026-12-29T07:28:38.317Z",
- "lot": "h2h5",
- "tag": "h2h5-2",
+ "at": "2026-12-29T07:38:32.647Z",
+ "lot": "h11",
+ "tag": "h11-0",
  "par": 3,
  "shards": [
   [
-   "H5L_ff_100C_1p95V_r31_p0_s3_t100_ref"
-  ],
-  [
-   "H5L_ss_n40C_1p60V_r15_p0_s0_t100_ref"
-  ],
-  [
-   "H5L_fs_100C_1p60V_r23_p0_s3_t25_ref"
-  ],
-  [
-   "H5L_ff_100C_1p95V_r31_p0_s3_t100_all"
-  ],
-  [
-   "H5L_ff_100C_1p95V_r31_p0_s3_t100",
-   "H5L_ss_100C_1p60V_r15_p1_s0_t100",
-   "H5L_ff_100C_1p95V_r31_p1_s3_t100",
-   "H5L_fs_n40C_1p60V_r15_p0_s3_t100"
-  ],
-  [
-   "H5L_ss_n40C_1p60V_r15_p0_s0_t100",
-   "H5L_ss_100C_1p95V_r15_p0_s0_t100",
-   "H5L_sf_n40C_1p60V_r15_p0_s0_t100",
-   "H5L_fs_n40C_1p60V_r15_p1_s3_t100"
-  ],
-  [
-   "H5L_fs_100C_1p60V_r23_p0_s3_t25",
-   "H5L_ss_100C_1p95V_r15_p1_s0_t100",
-   "H5L_sf_n40C_1p60V_r15_p1_s0_t100",
-   "H5L_fs_n40C_1p95V_r15_p0_s3_t100"
-  ],
-  [
-   "H5L_tt_25C_1p80V_r15_p0_s0_t100",
-   "H5L_ff_n40C_1p60V_r15_p0_s0_t100",
-   "H5L_sf_n40C_1p95V_r15_p0_s0_t100",
-   "H5L_fs_n40C_1p95V_r15_p1_s3_t100"
-  ],
-  [
-   "H5L_tt_25C_1p80V_r15_p1_s0_t100",
-   "H5L_ff_n40C_1p60V_r15_p1_s0_t100",
-   "H5L_sf_n40C_1p95V_r15_p1_s0_t100",
-   "H5L_fs_100C_1p60V_r31_p0_s3_t100"
-  ],
-  [
-   "H5L_ss_n40C_1p60V_r15_p1_s0_t100",
-   "H5L_ff_n40C_1p95V_r15_p0_s3_t100",
-   "H5L_sf_100C_1p60V_r15_p0_s0_t100",
-   "H5L_fs_100C_1p60V_r31_p1_s1_t100"
-  ],
-  [
-   "H5L_ss_n40C_1p95V_r15_p0_s0_t100",
-   "H5L_ff_n40C_1p95V_r15_p1_s0_t100",
-   "H5L_sf_100C_1p60V_r15_p1_s0_t100",
-   "H5L_fs_100C_1p95V_r31_p0_s3_t100"
-  ],
-  [
-   "H5L_ss_n40C_1p95V_r15_p1_s0_t100",
-   "H5L_ff_100C_1p60V_r31_p0_s3_t100",
-   "H5L_sf_100C_1p95V_r15_p0_s0_t100",
-   "H5L_fs_100C_1p95V_r31_p1_s3_t100"
-  ],
-  [
-   "H5L_ss_100C_1p60V_r15_p0_s0_t100",
-   "H5L_ff_100C_1p60V_r31_p1_s1_t100",
-   "H5L_sf_100C_1p95V_r15_p1_s0_t100"
+   "ff_s05",
+   "ff_s1"
   ]
  ]
 }
