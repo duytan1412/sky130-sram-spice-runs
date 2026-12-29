@@ -1,16 +1,16 @@
 {
- "at": "2026-12-29T06:45:12.838Z",
+ "at": "2026-12-29T07:15:03.987Z",
  "lot": "h2h5",
- "tag": "h2h5-mau",
+ "tag": "h2h5-smoke",
  "par": 3,
  "shards": [
   [
-   "CUT_ff_100C_1p95V_r0_p0",
-   "SO_MM"
+   "SMOKE_H2_tt_25C_1p80V_r31_p1_s1_w69_t25_n51",
+   "SMOKE_H5L_tt_25C_1p80V_r15_p1_s1_t100"
   ],
   [
-   "CUT_ss_n40C_1p60V_r15_p0",
-   "WHOLE_fs_100C_1p60V_r31_p1_s3"
+   "SMOKE_H2_tt_25C_1p80V_r0_p1_s2_w96_t100_n51",
+   "SMOKE_H2_tt_25C_1p80V_r31_p0_s1_w69_t25"
   ]
  ]
 }
